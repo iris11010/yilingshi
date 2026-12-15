@@ -111,8 +111,8 @@ export default function Index() {
           <p>My current research focuses on improving cognitive function. I use neuroimaging, computational modelling and meta-analysis to study cognition.</p>
           <p>At King’s College London, I studied how cannabinoids affect learning and memory, and how these effects relate to psychosis.</p>
           <ul id="projects" aria-label="Research projects">
-            <li>Pupil-Age</li>
-            <li>PBF-Emotion</li>
+            <li>Pupil-Age — a study of how pupil responses vary with age.</li>
+            <li>PBF-Emotion — a study of whether pupil biofeedback can help people regulate their emotions.</li>
             <li><a href="https://sites.google.com/view/cantrips/about?pli=1&amp;authuser=0">CANTRIPS</a> — a longitudinal study of cannabis use, cognition and psychotic symptoms.</li>
           </ul>
           <details id="skills">
