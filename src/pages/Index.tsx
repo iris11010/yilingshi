@@ -99,6 +99,7 @@ export default function Index() {
         </div>
       </header>
       <nav aria-label="Navigation">
+        <a href="#highlights">Current Highlights</a>
         <a href="#research">Research</a>
         <a href="#publications">Publications</a>
         <a href={posters}>Posters</a>
@@ -106,13 +107,17 @@ export default function Index() {
         <a href="#teaching">Teaching</a>
       </nav>
       <article>
+        <section id="highlights">
+          <h2>Current Highlights</h2>
+          <p>At Shenzhen University of Advanced Technology, I study how to improve cognitive function. My two current projects are <a href="#pupil-age">Pupil-Age</a> and <a href="#pbf-emotion">PBF-Emotion</a>.</p>
+        </section>
         <section id="research">
           <h2>Research</h2>
-          <p>My current research focuses on improving cognitive function. I use neuroimaging, computational modelling and meta-analysis to study cognition.</p>
+          <p>I use neuroimaging, computational modelling and meta-analysis to study cognition.</p>
           <p>At King’s College London, I studied how cannabinoids affect learning and memory, and how these effects relate to psychosis.</p>
           <ul id="projects" aria-label="Research projects">
-            <li>Pupil-Age — a study of how pupil responses vary with age.</li>
-            <li>PBF-Emotion — a study of whether pupil biofeedback can help people regulate their emotions.</li>
+            <li id="pupil-age">Pupil-Age — a study of how pupil responses vary with age.</li>
+            <li id="pbf-emotion">PBF-Emotion — a study of whether pupil biofeedback can help people regulate their emotions.</li>
             <li><a href="https://sites.google.com/view/cantrips/about?pli=1&amp;authuser=0">CANTRIPS</a> — a longitudinal study of cannabis use, cognition and psychotic symptoms.</li>
           </ul>
           <details id="skills">
