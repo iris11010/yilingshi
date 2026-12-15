@@ -100,6 +100,7 @@ export default function Index() {
       </header>
       <nav aria-label="Navigation">
         <a href="#research">Research</a>
+        <a href="#projects">Projects</a>
         <a href="#publications">Publications</a>
         <a href={posters}>Posters</a>
         <a href="#about">Short bio</a>
@@ -110,7 +111,6 @@ export default function Index() {
           <h2>Research</h2>
           <p>My current research focuses on improving cognitive function. I use neuroimaging, computational modelling and meta-analysis to study cognition.</p>
           <p>At King’s College London, I studied how cannabinoids affect learning and memory, and how these effects relate to psychosis.</p>
-          <p><a href="https://lnkd.in/eB4zfxsM">CANTRIPS</a> is a longitudinal study of cannabis use, cognition and psychotic symptoms.</p>
           <details id="skills">
             <summary>Methods and skills</summary>
             <p><strong>Bayesian meta-analysis</strong><br />
@@ -133,6 +133,14 @@ export default function Index() {
               <a href={posters + "GCP%20Certificate_Yiling%20Shi_2.jpg"}>Good Clinical Practice certificate</a>
             </p>
           </details>
+        </section>
+        <section id="projects">
+          <h2>Projects</h2>
+          <ul>
+            <li>Pupil-Age</li>
+            <li>PBF-Emotion</li>
+            <li><a href="https://lnkd.in/eB4zfxsM">CANTRIPS</a> — a longitudinal study of cannabis use, cognition and psychotic symptoms.</li>
+          </ul>
         </section>
         <section id="publications">
           <h2>Publications</h2>
