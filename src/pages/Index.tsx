@@ -1,4 +1,3 @@
-import { Link } from "react-router-dom";
 import "./profile.css";
 
 const articles = [
@@ -86,32 +85,6 @@ const achievements = [
   },
 ];
 
-const skillCategories = [
-  {
-    title: "Neuroimaging & Analysis",
-    skills: ["FSL (FEAT, MELODIC)", "XBAM", "fMRI", "1H-MRS", "HPC Pipelines", "Multimodal Integration"],
-  },
-  {
-    title: "Programming & Tools",
-    skills: ["Python", "R", "MATLAB", "Data Science", "Reproducible Workflows"],
-  },
-  {
-    title: "Clinical & Study Coordination (CANTRIPS)",
-    skills: [
-      "Ethics Applications & Governance",
-      "CARRMS Clinical Interviews",
-      "Good Clinical Practice (GCP, CTIMP-certified)",
-      "Teamwork & Coordination",
-      "Project Management",
-      "Gorilla Experiment Builder (Online Study Design)",
-    ],
-  },
-  {
-    title: "Computational Modelling",
-    skills: ["Bayesian Models", "Machine Learning", "XGBoost", "SHAP", "Cross-validation"],
-  },
-];
-
 const posters = import.meta.env.BASE_URL + "posters/";
 
 export default function Index() {
@@ -140,13 +113,25 @@ export default function Index() {
           <p><a href="https://lnkd.in/eB4zfxsM">CANTRIPS</a> is a longitudinal study of cannabis use, cognition and psychotic symptoms.</p>
           <details id="skills">
             <summary>Methods and skills</summary>
-            {skillCategories.map(group => (
-              <p key={group.title}><strong>{group.title}</strong><br />
-                {group.skills.map((skill, i) => (
-                  <span key={skill}>{i > 0 && ", "}<Link to={"/skills/" + encodeURIComponent(skill)}>{skill}</Link></span>
-                ))}
-              </p>
-            ))}
+            <p><strong>Bayesian meta-analysis</strong><br />
+              I used hierarchical Bayesian models to combine evidence from 62 randomised trials of THC and CBD.
+            </p>
+            <p><strong>Machine learning</strong><br />
+              I used XGBoost to explore which factors might explain differences in cognitive outcomes across studies.
+              I used cross-validation to assess predictive performance and SHAP to interpret individual predictions.
+            </p>
+            <p><strong>Neuroimaging</strong><br />
+              I combined fMRI and magnetic resonance spectroscopy (¹H-MRS) with behavioural data.
+              My imaging tools include FSL (FEAT and MELODIC) and XBAM.{" "}
+              <a href={posters + "Yiling_Shi_FSL.jpg"}>FSL certificate</a>
+            </p>
+            <p><strong>Research computing</strong><br />
+              I use Python, R and MATLAB for data analysis and build reproducible workflows for high-performance computing.
+            </p>
+            <p><strong>Clinical research</strong><br />
+              My work on CANTRIPS included ethics applications, clinical interviews, study coordination and online task design with Gorilla.{" "}
+              <a href={posters + "GCP%20Certificate_Yiling%20Shi_2.jpg"}>Good Clinical Practice certificate</a>
+            </p>
           </details>
         </section>
         <section id="publications">
