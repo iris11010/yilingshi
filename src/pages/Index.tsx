@@ -14,8 +14,9 @@ const articles = [
   {
     title: "The effect of cannabinoids on cognition: A Bayesian meta-analysis",
     authors: "Shi, Y. et al.",
-    journal: "In Preparation",
-    year: "2025",
+    journal: "Nature Mental Health",
+    status: "Forthcoming",
+    year: "",
     volume: "",
     pages: "",
     doi: "",
@@ -109,7 +110,7 @@ export default function Index() {
       <article>
         <section id="highlights">
           <h2>Current Highlights</h2>
-          <p><time dateTime="2026-12"><strong>December 2026</strong></time> — I revised my manuscript on pupil responses and cognition to include updated meta-analyses and figures.</p>
+          <p><em>Nature Mental Health</em> has accepted our paper on cannabinoids and cognitive performance. It will be published soon.</p>
           <p><time dateTime="2026-05-01"><strong>1 May 2026</strong></time> — King’s College London formally awarded me a PhD in Psychiatry.</p>
         </section>
         <section id="research">
@@ -146,7 +147,14 @@ export default function Index() {
         </section>
         <section id="publications">
           <h2>Publications</h2>
-          {articles.filter(a => a.doi).sort((a,b) => Number(b.year) - Number(a.year)).map(a => (
+          {articles.filter(a => a.status === "Forthcoming").map(a => (
+            <div className="paper" key={a.title} style={{ gridTemplateColumns: "1fr" }}>
+              <div><strong>{a.status}</strong> — {a.title}
+                <small>{a.authors} <em>{a.journal}</em>.</small>
+              </div>
+            </div>
+          ))}
+          {articles.filter(a => a.doi && !a.status).sort((a,b) => Number(b.year) - Number(a.year)).map(a => (
             <div className="paper" key={a.doi}>
               <span>{a.year}</span>
               <div><a href={"https://doi.org/" + a.doi}>{a.title}</a>
@@ -155,8 +163,7 @@ export default function Index() {
             </div>
           ))}
           <details>
-            <summary>Work in preparation and conference presentations</summary>
-            {articles.filter(a => !a.doi).map(a => <p key={a.title}>{a.authors} {a.title}. In preparation.</p>)}
+            <summary>Conference presentations</summary>
             <ul>{presentations.map(p => <li key={p.title}>{p.title}. {p.type}, {p.event}, {p.location}, {p.year}.</li>)}</ul>
           </details>
         </section>
