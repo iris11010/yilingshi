@@ -1,0 +1,48 @@
+body:has(.profile) { background: #fff; }
+.profile {
+  --columns: 22% minmax(0, 1fr);
+  --gap: 4%;
+  display: grid;
+  grid-template-columns: var(--columns);
+  gap: 30px var(--gap);
+  max-width: 950px;
+  margin: 30px auto 64px;
+  padding: 0 24px;
+  color: #252824;
+  font: 16px/1.55 Arial, Helvetica, sans-serif;
+  overflow-wrap: anywhere;
+}
+.profile header {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: var(--columns);
+  column-gap: var(--gap);
+  align-items: center;
+  background: #f8f6f0;
+  padding: 24px 0;
+}
+.profile h1 { padding-left: 24px; font-size: 32px; line-height: 1.2; font-weight: 700; letter-spacing: -.025em; }
+.profile h1 span { display: block; margin-top: 6px; color: #575951; font: 20px/1.4 serif; letter-spacing: .18em; }
+.profile header div { padding-right: 16px; }
+.profile a, .profile summary { color: #155856; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+.profile a:hover, .profile summary:hover { color: #923c1e; }
+.profile nav { display: flex; flex-direction: column; align-items: start; gap: 13px; padding: 2px 0 0 24px; }
+.profile section { margin-bottom: 30px; scroll-margin-top: 20px; }
+.profile h2 { margin-bottom: 10px; font-size: 21px; font-weight: bold; line-height: 1.35; }
+.profile p + p, .profile header p, .profile details { margin-top: 8px; }
+.profile summary { cursor: pointer; font-size: 15px; }
+.profile details p, .profile ul { margin: 10px 0 14px 18px; font-size: 15px; }
+.profile ul { list-style: disc; }
+.profile li + li { margin-top: 6px; }
+.profile .paper { display: grid; grid-template-columns: 48px 1fr; margin-bottom: 16px; line-height: 1.45; }
+.profile .paper span, .profile small { color: #555b57; font-size: 14px; }
+.profile small { display: block; margin-top: 4px; }
+@media (max-width: 780px) {
+  .profile { display: block; padding: 0 18px; margin-top: 16px; }
+  .profile header { display: block; padding: 18px; }
+  .profile h1 { padding: 0 0 10px; font-size: 28px; }
+  .profile h1 span { display: inline; margin-left: 6px; font-size: 17px; }
+  .profile header div { padding: 0; }
+  .profile nav { flex-flow: row wrap; gap: 6px 16px; padding: 16px 0 24px; font-size: 15px; }
+  .profile .paper { grid-template-columns: 42px 1fr; }
+}

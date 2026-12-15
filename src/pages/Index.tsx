@@ -1,29 +1,192 @@
-import Navigation from "@/components/Navigation";
-import Hero from "@/components/Hero";
-import About from "@/components/About";
-import Skills from "@/components/Skills";
-import TeachingExperience from "@/components/TeachingExperience";
-import Projects from "@/components/Projects";
-import Education from "@/components/Education";
-import Publications from "@/components/Publications";
-import Contact from "@/components/Contact";
-import Footer from "@/components/Footer";
+import { Link } from "react-router-dom";
+import "./profile.css";
 
-const Index = () => {
+const articles = [
+  {
+    title: "A single dose of cannabidiol modulates the relationship between hippocampal glutamate and learning-related prefrontal activation in individuals at Clinical High Risk of Psychosis",
+    authors: "Shi, Y., Davies, C., Wilson, R., Appiah-Kusi, E., Lythgoe, D.J., Modinos, G., & Bhattacharyya, S.",
+    journal: "Psychiatry Research: Neuroimaging",
+    year: "2025",
+    volume: "In Press",
+    pages: "112095",
+    doi: "10.1016/j.pscychresns.2025.112095",
+    posterUrl: "/posters/cbd-hippocampal-prefrontal-poster.pdf",
+  },
+  {
+    title: "The effect of cannabinoids on cognition: A Bayesian meta-analysis",
+    authors: "Shi, Y. et al.",
+    journal: "In Preparation",
+    year: "2025",
+    volume: "",
+    pages: "",
+    doi: "",
+  },
+  {
+    title: "A systematic evidence map of the association between cannabis use and psychosis-related outcomes across the psychosis continuum: An umbrella review of systematic reviews and meta-analyses",
+    authors: "Groening, J., Shi, Y. et al.",
+    journal: "Psychiatry Research",
+    year: "2023",
+    volume: "330",
+    pages: "115626",
+    doi: "10.1016/j.psychres.2023.115626",
+  },
+  {
+    title: "Analysis of the Prediction of Adolescent Depressive Diseases and the Mediating Effect of Exercise Factors Based on Basic Census Data",
+    authors: "Li, Q., Shi, Y. et al.",
+    journal: "The Journal of Physical Activity & Health",
+    year: "2024",
+    volume: "3(3)",
+    pages: "65",
+    doi: "10.18122/ijpah.3.3.65.boisestate",
+  },
+];
+
+const presentations = [
+  {
+    title: "Cannabinoid Effects on Cognition in Psychosis",
+    event: "Schizophrenia International Research Society",
+    location: "Chicago, IL",
+    year: "2025",
+    type: "Poster Presentation",
+  },
+  {
+    title: "CBD and Hippocampal-Prefrontal Connectivity in Clinical High Risk",
+    event: "European College of Neuropsychopharmacology",
+    location: "Barcelona, Spain",
+    year: "2023",
+    type: "Poster Presentation",
+  },
+  {
+    title: "Neuroimaging Mechanisms of Cannabinoid Effects",
+    event: "British Association of Psychopharmacology",
+    location: "Manchester, UK",
+    year: "2023",
+    type: "Poster Presentation",
+  },
+];
+
+const achievements = [
+  {
+    title: "King's–China Scholarship Council PhD Scholarship",
+    organization: "King's College London & China Scholarship Council",
+    year: "2021-2025",
+    description: "Full doctoral funding for research on cannabinoids and psychosis",
+  },
+  {
+    title: "Early Career Travel Award",
+    organization: "Schizophrenia International Research Society",
+    year: "2025",
+    description: "Supporting presentation at SIRS conference in Chicago",
+  },
+  {
+    title: "Brain Charity Travel Award",
+    organization: "The Brain Charity",
+    year: "2023, 2025",
+    description: "Travel funding for international conference presentations",
+  },
+];
+
+const skillCategories = [
+  {
+    title: "Neuroimaging & Analysis",
+    skills: ["FSL (FEAT, MELODIC)", "XBAM", "fMRI", "1H-MRS", "HPC Pipelines", "Multimodal Integration"],
+  },
+  {
+    title: "Programming & Tools",
+    skills: ["Python", "R", "MATLAB", "Data Science", "Reproducible Workflows"],
+  },
+  {
+    title: "Clinical & Study Coordination (CANTRIPS)",
+    skills: [
+      "Ethics Applications & Governance",
+      "CARRMS Clinical Interviews",
+      "Good Clinical Practice (GCP, CTIMP-certified)",
+      "Teamwork & Coordination",
+      "Project Management",
+      "Gorilla Experiment Builder (Online Study Design)",
+    ],
+  },
+  {
+    title: "Computational Modelling",
+    skills: ["Bayesian Models", "Machine Learning", "XGBoost", "SHAP", "Cross-validation"],
+  },
+];
+
+const posters = import.meta.env.BASE_URL + "posters/";
+
+export default function Index() {
   return (
-    <div className="min-h-screen">
-      <Navigation />
-      <Hero />
-      <About />
-      <Skills />
-      <TeachingExperience />
-      <Projects />
-      <Education />
-      <Publications />
-      <Contact />
-      <Footer />
-    </div>
+    <main className="profile" id="top">
+      <header id="contact">
+        <h1>Yiling Shi <span lang="zh">石依灵</span></h1>
+        <div>
+          <strong>Postdoctoral Researcher</strong><br />
+          <a href="https://www.suat-sz.edu.cn/en/">Shenzhen University of Advanced Technology</a>
+          <p><a href="mailto:yiling.shi@kcl.ac.uk">yiling.shi@kcl.ac.uk</a> · <a href="https://www.linkedin.com/in/yiling-%E4%BE%9D%E7%81%B5-shi-%E7%9F%B3-b09857245/">LinkedIn</a></p>
+        </div>
+      </header>
+      <nav aria-label="On this page">
+        <a href="#research">Research</a>
+        <a href="#publications">Publications</a>
+        <a href="#about">Short bio</a>
+        <a href="#teaching">Teaching</a>
+      </nav>
+      <article>
+        <section id="research">
+          <h2>Research</h2>
+          <p>My current research focuses on improving cognitive function. I use neuroimaging, computational modelling and meta-analysis to study cognition.</p>
+          <p>At King’s College London, I studied how cannabinoids affect learning and memory, and how these effects relate to psychosis.</p>
+          <details>
+            <summary>Projects and posters</summary>
+            <ul>
+              <li><a href="https://lnkd.in/eB4zfxsM">CANTRIPS</a> — a longitudinal study of cannabis use, cognition and psychotic symptoms.</li>
+              <li><a href={posters + "cbd-poster.jpg"}>Cannabidiol and hippocampal–prefrontal coupling in psychosis</a></li>
+              <li><a href={posters + "CAncog_SIRS_MAR25_page-0001.jpg"}>Bayesian meta-analysis of cannabinoid effects on cognition</a></li>
+              <li><a href={posters + "CANDOWN.png"}>THC and memory encoding and recall</a></li>
+              <li><a href={posters + "thesis_face.png"}>Doctoral thesis on cannabinoids, cognition and psychosis</a></li>
+            </ul>
+          </details>
+          <details id="skills">
+            <summary>Methods and skills</summary>
+            {skillCategories.map(group => (
+              <p key={group.title}><strong>{group.title}</strong><br />
+                {group.skills.map((skill, i) => (
+                  <span key={skill}>{i > 0 && ", "}<Link to={"/skills/" + encodeURIComponent(skill)}>{skill}</Link></span>
+                ))}
+              </p>
+            ))}
+          </details>
+        </section>
+        <section id="publications">
+          <h2>Publications</h2>
+          {articles.filter(a => a.doi).sort((a,b) => Number(b.year) - Number(a.year)).map(a => (
+            <div className="paper" key={a.doi}>
+              <span>{a.year}</span>
+              <div><a href={"https://doi.org/" + a.doi}>{a.title}</a>
+                <small>{a.authors} <em>{a.journal}</em>.</small>
+              </div>
+            </div>
+          ))}
+          <details>
+            <summary>Work in preparation and conference presentations</summary>
+            {articles.filter(a => !a.doi).map(a => <p key={a.title}>{a.authors} {a.title}. In preparation.</p>)}
+            <ul>{presentations.map(p => <li key={p.title}>{p.title}. {p.type}, {p.event}, {p.location}, {p.year}.</li>)}</ul>
+          </details>
+        </section>
+        <section id="about">
+          <h2>Short bio</h2>
+          <p>I’m a postdoctoral researcher at Shenzhen University of Advanced Technology. I earned my PhD in Psychiatry and MSc in Psychiatric Research (Distinction) at King’s College London. I studied medicine at Central South University.</p>
+          <details>
+            <summary>Awards and funding</summary>
+            <ul>{achievements.map(a => <li key={a.title}>{a.title}, {a.organization} ({a.year})</li>)}</ul>
+          </details>
+        </section>
+        <section id="teaching">
+          <h2>Teaching and clinical experience</h2>
+          <p>At King’s College London, I taught research methods and supervised MSc dissertations. My clinical training at Second Xiangya Hospital included psychiatry and general medical care.</p>
+        </section>
+        <a href="#top">Back to top ↑</a>
+      </article>
+    </main>
   );
-};
-
-export default Index;
+}
