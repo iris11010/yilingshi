@@ -110,6 +110,7 @@ export default function Index() {
         <section id="highlights">
           <h2>Current Highlights</h2>
           <p><time dateTime="2026-12"><strong>December 2026</strong></time> — I revised my manuscript on pupil responses and cognition to include updated meta-analyses and figures.</p>
+          <p><time dateTime="2026-05-01"><strong>1 May 2026</strong></time> — King’s College London formally awarded me a PhD in Psychiatry.</p>
         </section>
         <section id="research">
           <h2>Research</h2>
