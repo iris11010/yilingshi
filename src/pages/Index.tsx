@@ -113,7 +113,7 @@ export default function Index() {
           <ul id="projects" aria-label="Research projects">
             <li>Pupil-Age</li>
             <li>PBF-Emotion</li>
-            <li><a href="https://lnkd.in/eB4zfxsM">CANTRIPS</a> — a longitudinal study of cannabis use, cognition and psychotic symptoms.</li>
+            <li><a href="https://sites.google.com/view/cantrips/about?pli=1&amp;authuser=0">CANTRIPS</a> — a longitudinal study of cannabis use, cognition and psychotic symptoms.</li>
           </ul>
           <details id="skills">
             <summary>Methods and skills</summary>
