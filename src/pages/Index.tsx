@@ -125,9 +125,10 @@ export default function Index() {
           <p><a href="mailto:yiling.shi@kcl.ac.uk">yiling.shi@kcl.ac.uk</a> · <a href="https://www.linkedin.com/in/yiling-%E4%BE%9D%E7%81%B5-shi-%E7%9F%B3-b09857245/">LinkedIn</a></p>
         </div>
       </header>
-      <nav aria-label="On this page">
+      <nav aria-label="Navigation">
         <a href="#research">Research</a>
         <a href="#publications">Publications</a>
+        <a href={posters}>Posters</a>
         <a href="#about">Short bio</a>
         <a href="#teaching">Teaching</a>
       </nav>
@@ -136,16 +137,7 @@ export default function Index() {
           <h2>Research</h2>
           <p>My current research focuses on improving cognitive function. I use neuroimaging, computational modelling and meta-analysis to study cognition.</p>
           <p>At King’s College London, I studied how cannabinoids affect learning and memory, and how these effects relate to psychosis.</p>
-          <details>
-            <summary>Projects and posters</summary>
-            <ul>
-              <li><a href="https://lnkd.in/eB4zfxsM">CANTRIPS</a> — a longitudinal study of cannabis use, cognition and psychotic symptoms.</li>
-              <li><a href={posters + "cbd-poster.jpg"}>Cannabidiol and hippocampal–prefrontal coupling in psychosis</a></li>
-              <li><a href={posters + "CAncog_SIRS_MAR25_page-0001.jpg"}>Bayesian meta-analysis of cannabinoid effects on cognition</a></li>
-              <li><a href={posters + "CANDOWN.png"}>THC and memory encoding and recall</a></li>
-              <li><a href={posters + "thesis_face.png"}>Doctoral thesis on cannabinoids, cognition and psychosis</a></li>
-            </ul>
-          </details>
+          <p><a href="https://lnkd.in/eB4zfxsM">CANTRIPS</a> is a longitudinal study of cannabis use, cognition and psychotic symptoms.</p>
           <details id="skills">
             <summary>Methods and skills</summary>
             {skillCategories.map(group => (
