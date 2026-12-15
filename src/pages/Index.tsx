@@ -109,11 +109,11 @@ export default function Index() {
       <article>
         <section id="highlights">
           <h2>Current Highlights</h2>
-          <p>At Shenzhen University of Advanced Technology, I study how to improve cognitive function. My two current projects are <a href="#pupil-age">Pupil-Age</a> and <a href="#pbf-emotion">PBF-Emotion</a>.</p>
+          <p><time dateTime="2026-12"><strong>December 2026</strong></time> — I revised my manuscript on pupil responses and cognition to include updated meta-analyses and figures.</p>
         </section>
         <section id="research">
           <h2>Research</h2>
-          <p>I use neuroimaging, computational modelling and meta-analysis to study cognition.</p>
+          <p>My research at Shenzhen University of Advanced Technology focuses on improving cognitive function. I use neuroimaging, computational modelling and meta-analysis to study cognition.</p>
           <p>At King’s College London, I studied how cannabinoids affect learning and memory, and how these effects relate to psychosis.</p>
           <ul id="projects" aria-label="Research projects">
             <li id="pupil-age">Pupil-Age — a study of how pupil responses vary with age.</li>
