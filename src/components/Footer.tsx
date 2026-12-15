@@ -6,7 +6,7 @@ const Footer = () => {
           © {new Date().getFullYear()} Yiling Shi. All rights reserved.
         </p>
         <p className="text-muted-foreground text-sm mt-2">
-          PhD Student in Psychosis Research
+          Postdoctoral Researcher at Shenzhen University of Advanced Technology
         </p>
       </div>
     </footer>

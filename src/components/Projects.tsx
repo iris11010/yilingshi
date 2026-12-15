@@ -64,7 +64,7 @@ const Projects = () => {
           Research <span className="text-gradient">Projects</span>
         </h2>
         <p className="text-muted-foreground text-center max-w-2xl mx-auto mb-16 text-lg">
-          Current PhD research and ongoing projects at King's College London
+          My current research focuses on improving cognitive function. The projects below highlight my earlier work at King’s College London.
         </p>
 
         <div className="grid md:grid-cols-1 lg:grid-cols-2 gap-8 max-w-6xl mx-auto">
@@ -123,7 +123,7 @@ const Projects = () => {
                         <span className="font-medium">Supervisors:</span> {project.team.supervisors.join(", ")}
                       </div>
                       <div>
-                        <span className="font-medium">PhD Candidates:</span> {project.team.phd.join(", ")}
+                        <span className="font-medium">Doctoral Researchers:</span> {project.team.phd.join(", ")}
                       </div>
                       <div>
                         <span className="font-medium">MSc Students:</span> {project.team.msc.join(", ")}

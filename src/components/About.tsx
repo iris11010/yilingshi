@@ -16,7 +16,7 @@ const About = () => {
     {
       icon: Users,
       title: "Clinical Research",
-      description: "Focus on cannabinoids and cognition in psychosis",
+      description: "Studies of cognitive function and how to improve it",
     },
   ];
 
@@ -27,8 +27,8 @@ const About = () => {
           About <span className="text-gradient">Me</span>
         </h2>
         <p className="text-muted-foreground text-center max-w-2xl mx-auto mb-16 text-lg">
-          I'm a PhD candidate at King's College London investigating how cannabinoids affect cognition in psychosis.
-          My research combines neuroimaging, computational modelling, and meta-analytic approaches to understand these mechanisms.
+          I’m a postdoctoral researcher at Shenzhen University of Advanced Technology, where I study how to improve cognitive function.
+          During my doctoral research at King’s College London, I used neuroimaging, computational modelling and meta-analysis to investigate how cannabinoids affect cognition in psychosis.
         </p>
         
         <div className="grid md:grid-cols-3 gap-8 max-w-5xl mx-auto">

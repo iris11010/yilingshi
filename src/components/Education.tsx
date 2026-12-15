@@ -4,10 +4,10 @@ import { Card } from "@/components/ui/card";
 const Education = () => {
   const education = [
     {
-      degree: "PhD in Psychiatry (Candidate)",
+      degree: "PhD in Psychiatry",
       institution: "King's College London",
       location: "United Kingdom",
-      years: "2021 - Present",
+      years: "Started in 2021",
       thesis: "Mechanisms underlying the effects of cannabinoids on cognition: implications for psychosis",
       highlights: [
         "Designed multimodal neuroimaging analyses (fMRI + 1H-MRS + behaviour)",
